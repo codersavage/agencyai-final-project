@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+
+# Prompts that contain the whole brain, and raw run records.
+cover_letter_test/runs/*/private/
+
+# Session transcripts and anything else that must not be shared.
+private/
